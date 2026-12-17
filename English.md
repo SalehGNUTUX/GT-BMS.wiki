@@ -10,6 +10,11 @@
   needs a check / dangerous), why, and what to do. The full-charge reminder weighs the cell difference at the top of the last charge.
 - **Several batteries** (2.1): when the battery in use is gone, the app listens for all saved batteries and connects to the strongest
   (the bike you are on), never leaving one that is still heard. Tap the battery name to switch by hand; nearby ones are marked.
+- **Will I make it?** (2.3): enter a distance, one way or there and back; it says whether the charge is enough, the average speed to keep,
+  the charge on arrival, and what to charge to if it is not.
+- **Maintenance** (2.3): checks due by km or days, a notice when due, and a work log with costs.
+- **Health over time and PDF report** (2.3): capacity month by month from your charges, and a report to hand over, without position or battery identifier.
+- **Automatic encrypted backup** (2.3): AES-256 with your password, daily, weekly or monthly, in the app or a folder; old copies deleted by themselves.
 - **Computer**: GT-BMS Desktop for GNU/Linux (AppImage, deb, rpm), reads the battery over BlueZ and syncs with the phone on the home network.
 - **Supported BMS**: Bestway BWBM (tested), JBD/Xiaoxiang/Overkill, PowerQueen/LiTime/Redodo, 123SmartBMS, JK-BMS and Daly (experimental).
 - **Privacy**: no account, no ads, no tracking; data stays on your device. Only read commands are ever sent to the BMS.
