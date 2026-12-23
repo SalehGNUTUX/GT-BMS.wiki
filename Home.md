@@ -6,7 +6,7 @@
 
 **مراقب أنظمة إدارة البطاريات (BMS) عبر البلوتوث، للهاتف والحاسوب. حرّ، عربيّ الواجهة، وللقراءة فقط.**
 
-[الموقع](https://salehgnutux.github.io/GT-BMS/) · [أحدث إصدار](https://github.com/SalehGNUTUX/GT-BMS/releases/latest) · [English](English)
+[الموقع](https://salehgnutux.github.io/GT-BMS/) · [المقطع](https://salehgnutux.github.io/GT-BMS/#video) · [أحدث إصدار](https://github.com/SalehGNUTUX/GT-BMS/releases/latest) · [English](English)
 
 </div>
 
