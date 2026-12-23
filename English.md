@@ -15,6 +15,9 @@
 - **Maintenance** (2.3): checks due by km or days, a notice when due, and a work log with costs.
 - **Health over time and PDF report** (2.3): capacity month by month from your charges, and a report to hand over, without position or battery identifier.
 - **Automatic encrypted backup** (2.3): AES-256 with your password, daily, weekly or monthly, in the app or a folder; old copies deleted by themselves.
+- **Charges out of range** (2.4): a charge that goes on after the phone leaves is completed with its real end level when the battery
+  is heard again (or continued if still charging); the end is when you pressed "I unplugged it", else estimated from the charging current.
+- **Three widgets** (2.4): small, wide and large, with the details you choose (end of charge, time to your level, range, cell difference…).
 - **Computer**: GT-BMS Desktop for GNU/Linux (AppImage, deb, rpm), reads the battery over BlueZ and syncs with the phone on the home network.
 - **Supported BMS**: Bestway BWBM (tested), JBD/Xiaoxiang/Overkill, PowerQueen/LiTime/Redodo, 123SmartBMS, JK-BMS and Daly (experimental).
 - **Privacy**: no account, no ads, no tracking; data stays on your device. Only read commands are ever sent to the BMS.
